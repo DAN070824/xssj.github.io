@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  <entry>
+    <title>我的旅程</title>
+    <url>/xssj.github.io/2025/11/28/1/</url>
+    <content><![CDATA[<h1 id="Test"><a href="#Test" class="headerlink" title="Test"></a>Test</h1><p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/BBB.jpg"
+                      alt="alt text"
+                ></p>
+]]></content>
+  </entry>
+  <entry>
+    <title>网站使用指南</title>
+    <url>/xssj.github.io/2024/11/28/mannul/</url>
+    <content><![CDATA[<h1 id="说明"><a href="#说明" class="headerlink" title="说明"></a>说明</h1><p>该网站为dan的个人博客，有兴趣可以访问我的github（如何找到访问地址，请看下文）</p>
+<h1 id="页面功能"><a href="#页面功能" class="headerlink" title="页面功能"></a>页面功能</h1><h2 id="我的旅程-My-Journey"><a href="#我的旅程-My-Journey" class="headerlink" title="我的旅程 (My Journey)"></a>我的旅程 (My Journey)</h2><ul>
+<li><input disabled="" type="checkbox"> <strong>旅行记录</strong><ul>
+<li><input disabled="" type="checkbox"> 旅行地图展示</li>
+<li><input disabled="" type="checkbox"> 旅行时间线</li>
+<li><input disabled="" type="checkbox"> 目的地详情</li>
+<li><input disabled="" type="checkbox"> 旅行照片集</li>
+</ul>
+</li>
+</ul>
+<h2 id="我的音乐-My-Music"><a href="#我的音乐-My-Music" class="headerlink" title="我的音乐 (My Music)"></a>我的音乐 (My Music)</h2><ul>
+<li><input disabled="" type="checkbox"> <strong>音乐分享</strong><ul>
+<li><input disabled="" type="checkbox"> 音乐作品库</li>
+<li><input disabled="" type="checkbox"> 在线播放器</li>
+<li><input disabled="" type="checkbox"> 歌词展示</li>
+<li><input disabled="" type="checkbox"> 创作背景</li>
+</ul>
+</li>
+</ul>
+<h2 id="我的文章-My-Articles"><a href="#我的文章-My-Articles" class="headerlink" title="我的文章 (My Articles)"></a>我的文章 (My Articles)</h2><ul>
+<li><input disabled="" type="checkbox"> <strong>文章展示</strong><ul>
+<li><input disabled="" type="checkbox"> 文章目录</li>
+<li><input disabled="" type="checkbox"> 阅读统计</li>
+<li><input disabled="" type="checkbox"> 标签系统</li>
+<li><input disabled="" type="checkbox"> 搜索功能</li>
+</ul>
+</li>
+</ul>
+<h2 id="我的爱好-My-Hobbies"><a href="#我的爱好-My-Hobbies" class="headerlink" title="我的爱好 (My Hobbies)"></a>我的爱好 (My Hobbies)</h2><ul>
+<li><input disabled="" type="checkbox"> <strong>图片展示</strong><ul>
+<li><input disabled="" type="checkbox"> 相册画廊</li>
+<li><input disabled="" type="checkbox"> 分类浏览</li>
+<li><input disabled="" type="checkbox"> 大图预览</li>
+<li><input disabled="" type="checkbox"> 图片描述</li>
+</ul>
+</li>
+</ul>
+<h1 id="导航栏功能"><a href="#导航栏功能" class="headerlink" title="导航栏功能"></a>导航栏功能</h1><h2 id="头部导航栏"><a href="#头部导航栏" class="headerlink" title="头部导航栏"></a>头部导航栏</h2><ul>
+<li>头部导航栏</li>
+<li><input disabled="" type="checkbox"> <img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/image2.png"
+                      alt="alt text"
+                ><ul>
+<li><input disabled="" type="checkbox"> <strong>首页</strong> - 网站主页</li>
+<li><input disabled="" type="checkbox"> <strong>我的旅程</strong> - 旅行记录</li>
+<li><input disabled="" type="checkbox"> <strong>我的音乐</strong> - 音乐作品</li>
+<li><input disabled="" type="checkbox"> <strong>我的文章</strong> - 技术文章</li>
+<li><input disabled="" type="checkbox"> <strong>我的爱好</strong> - 图片画廊</li>
+<li><input disabled="" type="checkbox"> <strong>关于我</strong> <ul>
+<li><input disabled="" type="checkbox"> 个人简介</li>
+<li><input disabled="" type="checkbox"> 技能栈</li>
+<li><input disabled="" type="checkbox"> 我的<strong>Github</strong>网址</li>
+</ul>
+</li>
+<li><input disabled="" type="checkbox"> <strong>搜索功能</strong> - 全站搜索</li>
+</ul>
+</li>
+</ul>
+<h2 id="首页侧边导航栏"><a href="#首页侧边导航栏" class="headerlink" title="首页侧边导航栏"></a>首页侧边导航栏</h2><ul>
+<li><input disabled="" type="checkbox"> 首页侧边导航栏</li>
+<li><input disabled="" type="checkbox"> <img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/image3.png"
+                      alt="alt text"
+                ><ul>
+<li><input disabled="" type="checkbox"> <strong>内容快速访问</strong><ul>
+<li><input disabled="" type="checkbox"> 最新旅行记录</li>
+<li><input disabled="" type="checkbox"> 热门音乐作品</li>
+<li><input disabled="" type="checkbox"> 精选文章推荐</li>
+<li><input disabled="" type="checkbox"> 特色图片展示</li>
+</ul>
+</li>
+<li><input disabled="" type="checkbox"> <strong>外部链接</strong><ul>
+<li><input disabled="" type="checkbox"> <strong>Github直达</strong></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><h2 id="右下角控制面板"><a href="#右下角控制面板" class="headerlink" title="右下角控制面板"></a>右下角控制面板</h2><ul>
+<li><input disabled="" type="checkbox"> 右下角的<strong>设置图标</strong>可以调出以下功能</li>
+<li><input disabled="" type="checkbox"> <img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/image.png"
+                      alt="alt text"
+                ><ul>
+<li><input disabled="" type="checkbox"> 页面<strong>放大</strong></li>
+<li><input disabled="" type="checkbox"> 页面<strong>缩小</strong></li>
+<li><input disabled="" type="checkbox"> 更改<strong>页面风格</strong></li>
+<li><input disabled="" type="checkbox"> 跳转到<strong>页面底部</strong></li>
+</ul>
+</li>
+<li><input disabled="" type="checkbox"> 右下角齿轮下方的数字表示已阅读部分的<strong>占比</strong>，点击可以回到<strong>页面顶部</strong></li>
+</ul>
+<h1 id="快速开始指南"><a href="#快速开始指南" class="headerlink" title="快速开始指南"></a>快速开始指南</h1><ol>
+<li>浏览首页了解最新内容</li>
+<li>访问各页面查看具体内容</li>
+<li>使用搜索功能查找信息</li>
+<li>访问关于页面获取联系方式</li>
+</ol>
+<blockquote>
+<p>欢迎在各个页面留言交流！</p>
+</blockquote>
+]]></content>
+      <tags>
+        <tag>mannul</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>test</title>
+    <url>/xssj.github.io/2025/12/01/lll/</url>
+    <content><![CDATA[<h1 id="Test"><a href="#Test" class="headerlink" title="Test"></a>Test</h1><p>llll</p>
+]]></content>
+      <tags>
+        <tag>test</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title></title>
+    <url>/xssj.github.io/2025/11/29/text/</url>
+    <content><![CDATA[<p>sad</p>
+]]></content>
+  </entry>
+</search>
