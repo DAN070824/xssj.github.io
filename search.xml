@@ -3,142 +3,96 @@
   <entry>
     <title>我的旅程</title>
     <url>/xssj.github.io/2025/11/28/1/</url>
-    <content><![CDATA[<h1 id="Test"><a href="#Test" class="headerlink" title="Test"></a>Test</h1><p><img  
+    <content><![CDATA[<h1 id="青岛之旅"><a href="#青岛之旅" class="headerlink" title="青岛之旅"></a>青岛之旅</h1><p>青岛的海是有层次的。清晨在石老人海水浴场，雾霭把海天揉成朦胧的水彩。正午的八大关海岸，浪花在礁石上碎成千万片水晶。最动人的是傍晚的奥帆中心，落日像一枚熟透的柿子，缓缓坠入胶州湾的怀抱，把整片海染成流动的熔金。海风里总带着淡淡的咸和啤酒花的香——那是青岛独有的气息。当潮水退去，沙滩上留下贝壳拼成的星图，你会明白为什么这座城市的名字里带着“岛”字：它始终保持着与海若即若离的缠绵。<br><img  
                      lazyload
                      src="/images/loading.svg"
-                     data-src="/xssj.github.io/images/BBB.jpg"
+                     data-src="/xssj.github.io/images/1-1.JPG"
+                      alt="alt text"
+                ><br><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/1-2.JPG"
+                      alt="alt text"
+                ><br><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/1-3.JPG"
                       alt="alt text"
                 ></p>
 ]]></content>
-  </entry>
-  <entry>
-    <title>网站使用指南</title>
-    <url>/xssj.github.io/2024/11/28/mannul/</url>
-    <content><![CDATA[<h1 id="说明"><a href="#说明" class="headerlink" title="说明"></a>说明</h1><p>该网站为dan的个人博客，有兴趣可以访问我的github（如何找到访问地址，请看下文）</p>
-<h1 id="页面功能"><a href="#页面功能" class="headerlink" title="页面功能"></a>页面功能</h1><h2 id="我的旅程-My-Journey"><a href="#我的旅程-My-Journey" class="headerlink" title="我的旅程 (My Journey)"></a>我的旅程 (My Journey)</h2><ul>
-<li><input disabled="" type="checkbox"> <strong>旅行记录</strong><ul>
-<li><input disabled="" type="checkbox"> 旅行地图展示</li>
-<li><input disabled="" type="checkbox"> 旅行时间线</li>
-<li><input disabled="" type="checkbox"> 目的地详情</li>
-<li><input disabled="" type="checkbox"> 旅行照片集</li>
-</ul>
-</li>
-</ul>
-<h2 id="我的音乐-My-Music"><a href="#我的音乐-My-Music" class="headerlink" title="我的音乐 (My Music)"></a>我的音乐 (My Music)</h2><ul>
-<li><input disabled="" type="checkbox"> <strong>音乐分享</strong><ul>
-<li><input disabled="" type="checkbox"> 音乐作品库</li>
-<li><input disabled="" type="checkbox"> 在线播放器</li>
-<li><input disabled="" type="checkbox"> 歌词展示</li>
-<li><input disabled="" type="checkbox"> 创作背景</li>
-</ul>
-</li>
-</ul>
-<h2 id="我的文章-My-Articles"><a href="#我的文章-My-Articles" class="headerlink" title="我的文章 (My Articles)"></a>我的文章 (My Articles)</h2><ul>
-<li><input disabled="" type="checkbox"> <strong>文章展示</strong><ul>
-<li><input disabled="" type="checkbox"> 文章目录</li>
-<li><input disabled="" type="checkbox"> 阅读统计</li>
-<li><input disabled="" type="checkbox"> 标签系统</li>
-<li><input disabled="" type="checkbox"> 搜索功能</li>
-</ul>
-</li>
-</ul>
-<h2 id="我的爱好-My-Hobbies"><a href="#我的爱好-My-Hobbies" class="headerlink" title="我的爱好 (My Hobbies)"></a>我的爱好 (My Hobbies)</h2><ul>
-<li><input disabled="" type="checkbox"> <strong>图片展示</strong><ul>
-<li><input disabled="" type="checkbox"> 相册画廊</li>
-<li><input disabled="" type="checkbox"> 分类浏览</li>
-<li><input disabled="" type="checkbox"> 大图预览</li>
-<li><input disabled="" type="checkbox"> 图片描述</li>
-</ul>
-</li>
-</ul>
-<h1 id="导航栏功能"><a href="#导航栏功能" class="headerlink" title="导航栏功能"></a>导航栏功能</h1><h2 id="头部导航栏"><a href="#头部导航栏" class="headerlink" title="头部导航栏"></a>头部导航栏</h2><ul>
-<li>头部导航栏</li>
-<li><input disabled="" type="checkbox"> <img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/xssj.github.io/images/image2.png"
-                      alt="alt text"
-                ><ul>
-<li><input disabled="" type="checkbox"> <strong>首页</strong> - 网站主页</li>
-<li><input disabled="" type="checkbox"> <strong>我的旅程</strong> - 旅行记录</li>
-<li><input disabled="" type="checkbox"> <strong>我的音乐</strong> - 音乐作品</li>
-<li><input disabled="" type="checkbox"> <strong>我的文章</strong> - 技术文章</li>
-<li><input disabled="" type="checkbox"> <strong>我的爱好</strong> - 图片画廊</li>
-<li><input disabled="" type="checkbox"> <strong>关于我</strong> <ul>
-<li><input disabled="" type="checkbox"> 个人简介</li>
-<li><input disabled="" type="checkbox"> 技能栈</li>
-<li><input disabled="" type="checkbox"> 我的<strong>Github</strong>网址</li>
-</ul>
-</li>
-<li><input disabled="" type="checkbox"> <strong>搜索功能</strong> - 全站搜索</li>
-</ul>
-</li>
-</ul>
-<h2 id="首页侧边导航栏"><a href="#首页侧边导航栏" class="headerlink" title="首页侧边导航栏"></a>首页侧边导航栏</h2><ul>
-<li><input disabled="" type="checkbox"> 首页侧边导航栏</li>
-<li><input disabled="" type="checkbox"> <img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/xssj.github.io/images/image3.png"
-                      alt="alt text"
-                ><ul>
-<li><input disabled="" type="checkbox"> <strong>内容快速访问</strong><ul>
-<li><input disabled="" type="checkbox"> 最新旅行记录</li>
-<li><input disabled="" type="checkbox"> 热门音乐作品</li>
-<li><input disabled="" type="checkbox"> 精选文章推荐</li>
-<li><input disabled="" type="checkbox"> 特色图片展示</li>
-</ul>
-</li>
-<li><input disabled="" type="checkbox"> <strong>外部链接</strong><ul>
-<li><input disabled="" type="checkbox"> <strong>Github直达</strong></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><h2 id="右下角控制面板"><a href="#右下角控制面板" class="headerlink" title="右下角控制面板"></a>右下角控制面板</h2><ul>
-<li><input disabled="" type="checkbox"> 右下角的<strong>设置图标</strong>可以调出以下功能</li>
-<li><input disabled="" type="checkbox"> <img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/xssj.github.io/images/image.png"
-                      alt="alt text"
-                ><ul>
-<li><input disabled="" type="checkbox"> 页面<strong>放大</strong></li>
-<li><input disabled="" type="checkbox"> 页面<strong>缩小</strong></li>
-<li><input disabled="" type="checkbox"> 更改<strong>页面风格</strong></li>
-<li><input disabled="" type="checkbox"> 跳转到<strong>页面底部</strong></li>
-</ul>
-</li>
-<li><input disabled="" type="checkbox"> 右下角齿轮下方的数字表示已阅读部分的<strong>占比</strong>，点击可以回到<strong>页面顶部</strong></li>
-</ul>
-<h1 id="快速开始指南"><a href="#快速开始指南" class="headerlink" title="快速开始指南"></a>快速开始指南</h1><ol>
-<li>浏览首页了解最新内容</li>
-<li>访问各页面查看具体内容</li>
-<li>使用搜索功能查找信息</li>
-<li>访问关于页面获取联系方式</li>
-</ol>
-<blockquote>
-<p>欢迎在各个页面留言交流！</p>
-</blockquote>
-]]></content>
       <tags>
-        <tag>mannul</tag>
+        <tag>travel</tag>
       </tags>
   </entry>
   <entry>
-    <title>test</title>
-    <url>/xssj.github.io/2025/12/01/lll/</url>
-    <content><![CDATA[<h1 id="Test"><a href="#Test" class="headerlink" title="Test"></a>Test</h1><p>llll</p>
-]]></content>
+    <title>我的爱好</title>
+    <url>/xssj.github.io/2025/12/01/4/</url>
+    <content><![CDATA[<h1 id="JOY"><a href="#JOY" class="headerlink" title="JOY"></a>JOY</h1><p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/4-1.JPG"
+                      alt="alt text"
+                ><br><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/4-2.JPG"
+                      alt="alt text"
+                ></p>
+<h3 id="演唱会的魔力，在于它将音乐从私人耳机中解放，赋予其血肉与温度。当千万束光汇聚成星河，当合唱的声浪让空气震颤，我们购买的不仅是一场表演，更是一份“同在”的证明。那是一种奇妙的悖论——身处最拥挤的人群，却感到前所未有的自由与联结。舞台的辉煌照亮我们心底相似的脆弱与渴望，三小时的忘我，像一场集体的深呼吸，为庸常生活按下暂停键。我们在此确认：那些耳机里陪伴过无数日夜的旋律，原来也曾拯救过他人。这瞬间的共鸣，便足以抵御长久漂泊的孤寂。"><a href="#演唱会的魔力，在于它将音乐从私人耳机中解放，赋予其血肉与温度。当千万束光汇聚成星河，当合唱的声浪让空气震颤，我们购买的不仅是一场表演，更是一份“同在”的证明。那是一种奇妙的悖论——身处最拥挤的人群，却感到前所未有的自由与联结。舞台的辉煌照亮我们心底相似的脆弱与渴望，三小时的忘我，像一场集体的深呼吸，为庸常生活按下暂停键。我们在此确认：那些耳机里陪伴过无数日夜的旋律，原来也曾拯救过他人。这瞬间的共鸣，便足以抵御长久漂泊的孤寂。" class="headerlink" title="演唱会的魔力，在于它将音乐从私人耳机中解放，赋予其血肉与温度。当千万束光汇聚成星河，当合唱的声浪让空气震颤，我们购买的不仅是一场表演，更是一份“同在”的证明。那是一种奇妙的悖论——身处最拥挤的人群，却感到前所未有的自由与联结。舞台的辉煌照亮我们心底相似的脆弱与渴望，三小时的忘我，像一场集体的深呼吸，为庸常生活按下暂停键。我们在此确认：那些耳机里陪伴过无数日夜的旋律，原来也曾拯救过他人。这瞬间的共鸣，便足以抵御长久漂泊的孤寂。"></a>演唱会的魔力，在于它将音乐从私人耳机中解放，赋予其血肉与温度。当千万束光汇聚成星河，当合唱的声浪让空气震颤，我们购买的不仅是一场表演，更是一份“同在”的证明。那是一种奇妙的悖论——身处最拥挤的人群，却感到前所未有的自由与联结。舞台的辉煌照亮我们心底相似的脆弱与渴望，三小时的忘我，像一场集体的深呼吸，为庸常生活按下暂停键。我们在此确认：那些耳机里陪伴过无数日夜的旋律，原来也曾拯救过他人。这瞬间的共鸣，便足以抵御长久漂泊的孤寂。</h3>]]></content>
       <tags>
-        <tag>test</tag>
+        <tag>hobby</tag>
       </tags>
   </entry>
   <entry>
-    <title></title>
-    <url>/xssj.github.io/2025/11/29/text/</url>
-    <content><![CDATA[<p>sad</p>
+    <title>我的文章</title>
+    <url>/xssj.github.io/2025/12/01/3/</url>
+    <content><![CDATA[<h1 id="READ"><a href="#READ" class="headerlink" title="READ"></a>READ</h1><h2 id="向死而生：《活着》中的生命韧性与存在之光"><a href="#向死而生：《活着》中的生命韧性与存在之光" class="headerlink" title="向死而生：《活着》中的生命韧性与存在之光"></a>向死而生：《活着》中的生命韧性与存在之光</h2><p>读罢余华的《活着》，合上书页，胸口仿佛压着一块沉重的石碑。这并非因为故事的悲惨——虽然福贵的一生确实充满了无尽的苦难，而是因为在所有苦难的背后，我看到了生命本身那种近乎荒谬的坚韧，以及人在面对命运碾压时依然保持的尊严。</p>
+<p>福贵的人生是一场缓慢的凌迟。从地主少爷到贫苦农民，从战场幸存到亲人相继离去，他眼睁睁地看着父母、妻子、儿女、孙子一个个先他而去。余华的笔触冷静得近乎残忍，他不渲染悲伤，不煽情，只是平静地叙述，就像福贵老牛耕地一样，一锄头一锄头地刨开生活的真相。这种零度叙事反而让悲剧拥有了更大的冲击力——生活本身已经足够沉重，无需任何修饰。</p>
+<p>但《活着》的伟大之处不在于它描绘了多少苦难，而在于它展示了人如何与苦难共存。福贵没有反抗，没有抱怨，甚至没有太多的悲伤。他只是在每一个亲人离去后，继续活着，像土地一样沉默地承受一切。这种态度初看似乎消极，细想却蕴含着深刻的智慧：活着本身就是对命运最有力的回应。当外在的一切都被剥夺，生命本身的存在就成为最后的堡垒，也是最坚固的堡垒。</p>
+<p>福贵与老牛的关系是全书最动人的隐喻。那头同样年迈的牛，就像福贵自己的镜像，两个生命在黄昏的田野里相依为命，无需言语，只因彼此都懂得活着的重量。这种超越物种的情感联结，暗示着生命在最本质层面的相通——无论人还是动物，最终都要独自面对存在的孤寂，但也正因如此，每一个坚持活着的生命都值得敬畏。</p>
+<p>余华通过福贵的一生，实际上是在探讨一个存在主义的命题：当生命被剥离所有外在价值——财富、地位、亲情、理想，只剩下纯粹的存在时，活着还有什么意义？福贵给出了他的答案：活着不需要意义，活着本身就是意义。这种看似虚无的结论，实则包含着对生命最深的敬意。就像西绪福斯推石上山，明知徒劳却依然坚持，这种坚持本身就是对荒谬世界的反抗。</p>
+<p>在当代这个追求成功、效率、快乐的时代，《活着》提供了一种另类的生活哲学。我们总是被教导要活得精彩、活得有意义，却很少有人告诉我们，如何面对无意义的苦难，如何在失去一切后依然保持活下去的勇气。福贵的智慧在于，他接受了生活的全部——不仅是甜蜜，更是苦涩；不仅是得到，更是失去。这种全然的接受，让他获得了某种超越性的自由。</p>
+<p>小说的结尾，福贵牵着老牛渐渐远去，唱着歌谣：“少年去游荡，中年想掘藏，老年做和尚。”这简单的三句话，概括了一个人的一生，也道出了生命的真谛：所有的追逐终将归于平静。福贵不是英雄，他只是千万个普通中国人中的一个，但他的故事却触动了无数人的心灵，因为在他身上，我们看到了人类共通的命运，以及在命运面前，人所能保有的最后尊严。</p>
+<p>《活着》提醒我们，生命的价值不在于你获得了什么，而在于你经历了什么，以及你如何面对这些经历。在苦难中依然选择活着，这本身就是一种胜利，一种任何人都无法剥夺的胜利。当福贵回顾自己多舛的一生时，他能够平静地讲述，能够与一头老牛相依为命，这何尝不是一种超越了苦难的智慧？</p>
+<p>读完《活着》，我们或许能够重新思考“活着”的定义——它不仅是呼吸和心跳，更是一种态度，一种在认清生活真相后依然热爱生活的勇气。在这个意义上，每一个认真活着的人，都是自己的英雄。</p>
 ]]></content>
+      <tags>
+        <tag>article</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>我的音乐</title>
+    <url>/xssj.github.io/2025/12/01/2/</url>
+    <content><![CDATA[<h1 id="MY-MUSIC"><a href="#MY-MUSIC" class="headerlink" title="MY MUSIC"></a>MY MUSIC</h1><div class="tabs" id="tab-1"><ul class="nav-tabs"><li class="tab active"><a class="#1-1">万古</a></li><li class="tab"><a class="#1-2">冰冷热带鱼</a></li><li class="tab"><a class="#1-3">GBLOCK MIXTAPE</a></li><li class="tab"><a class="#1-4">羞于启齿</a></li></ul><div class="tab-content"><div class="tab-pane active" id="1-1"><p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/2-1.JPG"
+                      alt="alt text"
+                ></p>
+<h3 id="《万古》是一张让时间失效的专辑。它没有追逐当下任何一种流潮，而是将编曲沉入深谷般的低音与微弱的合成器闪烁中，构建出空旷而私密的听觉场域。人声时而如耳畔呢喃，时而化为遥远的回响，仿佛在测量个体情绪与亘古寂静之间的距离。它不提供廉价的宣泄，而是引导听者潜入自身内部未被勘探的幽暗水域。那些漫长的器乐铺陈与留白，不是空洞，恰恰是情绪的实体。整张专辑如同一场缓慢的献祭——将细碎的当代悲伤，淬炼成某种接近永恒的、庄严的存在形态。它证明了在音乐里，真正的“古”并非指向过去，而是对时间深渊的一次深情凝视。"><a href="#《万古》是一张让时间失效的专辑。它没有追逐当下任何一种流潮，而是将编曲沉入深谷般的低音与微弱的合成器闪烁中，构建出空旷而私密的听觉场域。人声时而如耳畔呢喃，时而化为遥远的回响，仿佛在测量个体情绪与亘古寂静之间的距离。它不提供廉价的宣泄，而是引导听者潜入自身内部未被勘探的幽暗水域。那些漫长的器乐铺陈与留白，不是空洞，恰恰是情绪的实体。整张专辑如同一场缓慢的献祭——将细碎的当代悲伤，淬炼成某种接近永恒的、庄严的存在形态。它证明了在音乐里，真正的“古”并非指向过去，而是对时间深渊的一次深情凝视。" class="headerlink" title="《万古》是一张让时间失效的专辑。它没有追逐当下任何一种流潮，而是将编曲沉入深谷般的低音与微弱的合成器闪烁中，构建出空旷而私密的听觉场域。人声时而如耳畔呢喃，时而化为遥远的回响，仿佛在测量个体情绪与亘古寂静之间的距离。它不提供廉价的宣泄，而是引导听者潜入自身内部未被勘探的幽暗水域。那些漫长的器乐铺陈与留白，不是空洞，恰恰是情绪的实体。整张专辑如同一场缓慢的献祭——将细碎的当代悲伤，淬炼成某种接近永恒的、庄严的存在形态。它证明了在音乐里，真正的“古”并非指向过去，而是对时间深渊的一次深情凝视。"></a>《万古》是一张让时间失效的专辑。它没有追逐当下任何一种流潮，而是将编曲沉入深谷般的低音与微弱的合成器闪烁中，构建出空旷而私密的听觉场域。人声时而如耳畔呢喃，时而化为遥远的回响，仿佛在测量个体情绪与亘古寂静之间的距离。它不提供廉价的宣泄，而是引导听者潜入自身内部未被勘探的幽暗水域。那些漫长的器乐铺陈与留白，不是空洞，恰恰是情绪的实体。整张专辑如同一场缓慢的献祭——将细碎的当代悲伤，淬炼成某种接近永恒的、庄严的存在形态。它证明了在音乐里，真正的“古”并非指向过去，而是对时间深渊的一次深情凝视。</h3></div><div class="tab-pane" id="1-2"><p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/2-2.JPG"
+                      alt="alt text"
+                ></p></div><div class="tab-pane" id="1-3"><p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/2-3.JPG"
+                      alt="alt text"
+                ></p></div><div class="tab-pane" id="1-4"><p><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/xssj.github.io/images/2-4.JPG"
+                      alt="alt text"
+                ></p></div></div></div>
+
+
+
+
+
+]]></content>
+      <tags>
+        <tag>music</tag>
+      </tags>
   </entry>
 </search>
